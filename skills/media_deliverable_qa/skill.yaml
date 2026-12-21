@@ -1,0 +1,8 @@
+name: "media_deliverable_qa"
+title: "Media Deliverable QA"
+description: "Check a generated video, image, cover or 3D render against its locked face, voice, design and product references by eye and ear before delivery, so mismatches are caught instead of passed to the user."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

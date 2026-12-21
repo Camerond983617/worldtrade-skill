@@ -1,0 +1,8 @@
+name: "external_skill_vetting"
+title: "External Skill and Tool Vetting"
+description: "Vet a third party skill, plugin or tool from a link or post and give a clear install, borrow or skip verdict before anything is installed."
+category: "Learning and customization"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

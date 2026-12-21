@@ -1,0 +1,8 @@
+name: "direction_change_propagation"
+title: "Direction Change Propagation"
+description: "When the user replaces a direction, rule or format, remove the old version from every queue, schedule and standing file so later work follows only the new version."
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
